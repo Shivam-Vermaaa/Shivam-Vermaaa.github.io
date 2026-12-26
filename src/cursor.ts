@@ -12,7 +12,7 @@ const FACE = `<svg viewBox="0 0 64 64" width="36" height="36"><clipPath id="tag-
 
 /** What the tag says over an element: text, '' for the face alone, or null to hide it. */
 function says(el: Element) {
-  if (el.closest('.door-r, dialog')) return null;
+  if (el.closest('.door-r, dialog, .cv')) return null;
   const link = el.closest('a, button'), href = link?.getAttribute('href') ?? '';
   if (href.endsWith('resume.pdf')) return 'VIEW RESUME';
   if (href === '#contact' || href.startsWith('mailto:')) return 'SAY HI';

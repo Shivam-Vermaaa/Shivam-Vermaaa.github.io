@@ -23,6 +23,7 @@ const menu = `
 const rail = `
 <nav class="rail" aria-label="Sections"><ul>${[['top', 'Start'], ...NAV].map(([id, label], i) => `<li><a href="#${id}"${i ? '' : ' aria-current="true"'}><span>${label}</span></a></li>`).join('')}</ul></nav>`;
 
+const resume = LINKS.find(l => l.label === 'Resume')?.href;
 const hero = `
 <section class="hero" aria-labelledby="name">
   <div class="stage">
@@ -30,8 +31,8 @@ const hero = `
     <h1 id="name"><span class="first"><span>SHIVAM</span></span> <span class="last"><span>VERMA</span></span></h1>
     ${pic({ name: 'portrait', widths: [480, 736, 1104, 1472], sizes: '(min-width: 1024px) 51vw, (min-width: 768px) 96vw, 155vw', w: 1472, h: 1482, cls: 'face', eager: true, alt: 'Portrait of Shivam Verma in a black jacket, looking to the left, lit in green from the right.' })}
     <div class="position"><p>${esc(ROLE)}</p>
-      <div class="actions"><a class="btn btn-1" href="#deployments">VIEW DEPLOYMENTS</a><a class="btn btn-2" href="#contact">INITIATE CONTACT</a></div></div>
-    <ul class="telemetry"><li class="on"><span>STATUS:</span> OPEN TO ROLES</li><li><span>EXPERIENCE:</span> 2+ YRS</li><li><span>FOCUS:</span> LLM · RAG · FULL STACK</li><li class="cue" aria-hidden="true">SCROLL ↓</li></ul>
+      <div class="actions">${resume ? `<a class="btn btn-1 cv" href="${esc(resume)}" download="Shivam-Verma-Resume.pdf">DOWNLOAD RESUME</a>` : ''}<a class="btn btn-2" href="#deployments">VIEW DEPLOYMENTS</a><a class="btn btn-2" href="#contact">INITIATE CONTACT</a></div></div>
+    <ul class="telemetry"><li class="on"><span>STATUS:</span> OPEN TO ROLES</li><li><span>AVAILABLE:</span> REMOTE OR RELOCATE · <b class="nb">ANY TIMEZONE</b></li><li><span>EXPERIENCE:</span> 2+ YRS</li><li><span>FOCUS:</span> LLM · RAG · FULL STACK</li><li class="cue" aria-hidden="true">SCROLL ↓</li></ul>
   </div>
 </section>
 <div class="eyes" aria-hidden="true">${pic({ name: 'eyes', widths: [720, 1440], sizes: '100vw', w: 1440, h: 201, alt: '' })}<i class="lid up"></i><i class="lid down"></i></div>`;
