@@ -104,6 +104,18 @@ dialog::backdrop { background: rgb(7 9 10 / .72); }
 .rail a:hover span, .rail a:focus-visible span { opacity: 1; }
 @media (max-width: 1023px) { .rail { display: none; } }
 
+/* Tag that trails the mouse. Its script adds it, only where there is a mouse. */
+.tag { position: fixed; left: 0; top: 0; z-index: 40; pointer-events: none; opacity: 0; transition: opacity .15s; }
+.tag.shown { opacity: 1; }
+.tag-in { position: absolute; width: max-content; left: 18px; top: 18px; display: flex; align-items: center; padding: 3px; border: 1px solid var(--reactor); border-radius: 22px; background: var(--void); }
+.tag.left .tag-in { left: auto; right: 14px; } .tag.up .tag-in { top: auto; bottom: 14px; }
+.tag svg { display: block; flex: none; }
+.tag-text { display: grid; grid-template-columns: 0fr; transition: grid-template-columns .3s var(--out); }
+.tag.wide .tag-text { grid-template-columns: 1fr; }
+.tag-text span { min-width: 0; overflow: hidden; font: 400 12px/1.33 var(--mono); white-space: nowrap; }
+.tag-text span::before { content: ''; display: inline-block; width: 8px; } .tag-text span::after { content: ''; display: inline-block; width: 12px; }
+@media (prefers-reduced-motion: reduce) { .tag { display: none; } }
+
 /* Project file */
 .drawer { margin: 0 0 0 auto; width: min(768px, 100vw); height: 100dvh; background: var(--surface); border-left: 2px solid var(--reactor); overflow-y: auto; }
 .drawer-in { display: grid; justify-items: start; gap: 32px; padding: 48px 64px; }

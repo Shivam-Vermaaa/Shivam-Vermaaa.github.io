@@ -31,7 +31,7 @@ const hero = `
     ${pic({ name: 'portrait', widths: [480, 736, 1104, 1472], sizes: '(min-width: 1024px) 51vw, (min-width: 768px) 96vw, 155vw', w: 1472, h: 1482, cls: 'face', eager: true, alt: 'Portrait of Shivam Verma in a black jacket, looking to the left, lit in green from the right.' })}
     <div class="position"><p>${esc(ROLE)}</p>
       <div class="actions"><a class="btn btn-1" href="#deployments">VIEW DEPLOYMENTS</a><a class="btn btn-2" href="#contact">INITIATE CONTACT</a></div></div>
-    <ul class="telemetry"><li class="on"><span>SYSTEM:</span> ONLINE</li><li><span>EXPERIENCE:</span> 2+ YRS</li><li><span>FOCUS:</span> LLM · RAG · FULL STACK</li><li class="cue" aria-hidden="true">SCROLL ↓</li></ul>
+    <ul class="telemetry"><li class="on"><span>STATUS:</span> OPEN TO ROLES</li><li><span>EXPERIENCE:</span> 2+ YRS</li><li><span>FOCUS:</span> LLM · RAG · FULL STACK</li><li class="cue" aria-hidden="true">SCROLL ↓</li></ul>
   </div>
 </section>
 <div class="eyes" aria-hidden="true">${pic({ name: 'eyes', widths: [720, 1440], sizes: '100vw', w: 1440, h: 201, alt: '' })}<i class="lid up"></i><i class="lid down"></i></div>`;
