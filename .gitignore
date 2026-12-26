@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+.env.local
+# Everything in public/ is published. Only the PDF resume should be, not the Word original.
+public/*.docx
